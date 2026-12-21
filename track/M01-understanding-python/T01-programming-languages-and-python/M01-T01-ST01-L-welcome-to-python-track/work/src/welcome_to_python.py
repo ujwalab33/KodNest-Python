@@ -1,4 +1,6 @@
-print("welcome to the python track")
-print("my  name is ujwal")
-print("my goal is to become a python developer")
-print("i selected python because i want tobuild applications using data,automation and ai")
+percentage = 80
+active_backlogs = 0
+if percentage >= 60 and active_backlogs == 0:
+    print("eligible ")
+else:
+    print("not eleigible")
